@@ -4,9 +4,24 @@
 
 This repository contains a curated list of papers and resources related to the survey titled "**The Duality of Generative AI and Reinforcement Learning in Robotics: A Review**".
 
+**Published review** · [Information Fusion, Volume 129, May 2026, Article 104003](https://doi.org/10.1016/j.inffus.2025.104003)
+
 The paper explores the synergy between modern generative AI tools (transformer- and diffusion-based models) and Reinforcement Learning (RL) for advancing robotic intelligence and physical grounding.
 
 We also provide five Excel files (one for each category) that offer detailed summaries of the analyses we performed using the paper's taxonomy. These summaries cover several features of the analyzed papers, such as `name of the framework`, `model used`, `code availability`, `dataset`, `type of application`, `simulation vs. real-world`, `crosscategories`, `experiment evaluation`, `year of publication`, and `short description`.
+
+## December 2026 update
+
+This update adds 127 papers, including 111 first submitted in 2026. Each new entry appears once, under its main contribution, and uses the year of its first arXiv submission. The figures and Excel tables cover the original review.
+
+| Research topic | Sections |
+| --- | --- |
+| Feedback and perception | [Reward signals](#reward-signal) · [Task progress and reward reliability](#5task-progress-and-reward-reliability) · [State representations](#state-representation) |
+| Planning and training | [Planning and exploration](#planning--exploration) · [Generated tasks and curricula](#generated-tasks-and-curricula) · [World models as simulators](#world-models-as-simulators) |
+| Robot control | [Language and action feedback](#language-and-action-feedback) · [Residual RL and policy steering](#residual-rl-and-policy-steering) · [Whole-body control](#generative-priors-for-whole-body-control) |
+| Training generative policies | [Pre-training](#rl-pre-training) · [Fine-tuning](#generative-policy-rl-fine-tuning) · [Diffusion policies](#diffusion-policy-optimization) · [Flow matching](#flow-matching-policies) |
+| Vision, language and action | [VLA adaptation](#vision-language-action-models) · [Real-world experience](#learning-from-real-world-experience) · [Video and world-action models](#video-and-world-action-models) · [Reasoning and navigation](#robot-reasoning-and-navigation) |
+| Transfer and safety | [Policy distillation](#policy-distillation) · [Policy safety](#policy-safety-new) |
 
 ## Abstract
 
@@ -108,6 +123,10 @@ This section explores how generative AI models address key challenges in robotic
  - (2025)! Reward Evolution with Graph-of-Thoughts: A Bi-Level Language Model Framework for Reinforcement Learning [[paper]](https://arxiv.org/abs/2509.16136)
  - (2025)! Embodied-R: Collaborative Framework for Activating Embodied Spatial Reasoning in Foundation Models via Reinforcement Learning [[paper]](https://arxiv.org/pdf/2504.12680)
  - (2025)! Grounding Multimodal LLMs to Embodied Agents that Ask for Help with Reinforcement Learning [[paper]](https://arxiv.org/abs/2504.00907)
+ - (2026)! Discovering Reinforcement Learning Interfaces with Large Language Models [[paper]](https://arxiv.org/abs/2605.03408)
+ - (2026)! EvoNav: Evolutionary Reward Function Design for Robot Navigation with Large Language Models [[paper]](https://arxiv.org/abs/2605.11859)
+ - (2026)! RDA: Reward Design Agent for Reinforcement Learning [[paper]](https://arxiv.org/abs/2606.01672)
+ - (2026)! Causal Reward World Models: Zero-shot Reward Design for Automated Skill Generation [[paper]](https://arxiv.org/abs/2606.23280)
 
 ##### 2.VLMs for reward learning
 - Learning transferable visual models from natural language supervision [[paper]](https://doi.org/10.48550/arXiv.2103.00020)
@@ -126,6 +145,13 @@ This section explores how generative AI models address key challenges in robotic
 - (2025)! A Vision-Language-Action-Critic Model for Robotic Real-World Reinforcement Learning [[paper]](https://arxiv.org/abs/2509.15937)
 - (2025)! Policy Learning from Large Vision-Language Model Feedback without Reward Modeling [[paper]](https://arxiv.org/abs/2507.23391)
 - (2025)! VARP: Reinforcement Learning from Vision-Language Model Feedback with Agent Regularized Preferences [[paper]](https://arxiv.org/abs/2503.13817)
+- (2025)! ReWiND: Language-Guided Rewards Teach Robot Policies without New Demonstrations [[paper]](https://arxiv.org/abs/2505.10911)
+- (2026)! RoboReward: General-Purpose Vision-Language Reward Models for Robotics [[paper]](https://arxiv.org/abs/2601.00675)
+- (2026)! Large Reward Models: Generalizable Online Robot Reward Generation with Vision-Language Models [[paper]](https://arxiv.org/abs/2603.16065)
+- (2026)! SOLE-R1: Video-Language Reasoning as the Sole Reward for On-Robot Reinforcement Learning [[paper]](https://arxiv.org/abs/2603.28730)
+- (2026)! D&A: Decoupling Description and Assessment Enables VLMs as Zero-Shot Robotic Reward Models [[paper]](https://arxiv.org/abs/2611.03622)
+- (2026)! AutoStageRL: From Human Video to Long-Horizon Loco-Manipulation Across Embodiments [[paper]](https://arxiv.org/abs/2612.06980)
+- (2026)! Robotic Reward-R1: RL-Based Reward Model Training for World-Model-Driven VLA Policy [[paper]](https://arxiv.org/abs/2612.19314)
 
 ##### 3.Reward learning with diffusion models
 - Diffusion Reward: Learning Rewards via Conditional Video Diffusion [[paper]](https://arxiv.org/abs/2312.14134)
@@ -135,6 +161,7 @@ This section explores how generative AI models address key challenges in robotic
 - Learning a Diffusion Model Policy from Rewards via Q-Score Matching [[paper]](https://arxiv.org/abs/2312.11752)
 - (2025)! TeViR: Text-to-Video Reward with Diffusion Models for Efficient Reinforcement Learning [[paper]](https://arxiv.org/abs/2505.19769)
 - (2025)! GenFlowRL: Shaping Rewards with Generative Object-Centric Flow in Visual Reinforcement Learning [[paper]](https://arxiv.org/abs/2508.11049)
+- (2025)! Goal-Driven Reward by Video Diffusion Models for Reinforcement Learning [[paper]](https://arxiv.org/abs/2512.00961)
 
 ##### 4.Learning rewards from video prediction
 - Learning Generalizable Robotic Reward Functions from 'In-The-Wild' Human Videos [[paper]](https://arxiv.org/abs/2103.16817)
@@ -143,6 +170,18 @@ This section explores how generative AI models address key challenges in robotic
 - Vip: Towards universal visual reward and representation via value-implicit pre-training [[paper]](https://arxiv.org/abs/2210.00030)
 - (2025)! VideoWorld: Exploring Knowledge Learning from Unlabeled Videos [[paper]](https://openaccess.thecvf.com/content/CVPR2025/html/Ren_VideoWorld_Exploring_Knowledge_Learning_from_Unlabeled_Videos_CVPR_2025_paper.html)
 - (2025)! LuciBot: Automated Robot Policy Learning from Generated Videos [[paper]](https://arxiv.org/abs/2503.09871)
+- (2025)! TimeRewarder: Learning Dense Reward from Passive Videos via Frame-wise Temporal Distance [[paper]](https://arxiv.org/abs/2509.26627)
+
+##### 5.Task progress and reward reliability
+
+These papers study how to measure progress during a task and when a high learned reward can mask a failed attempt.
+
+- (2025)! Robo-Dopamine: General Process Reward Modeling for High-Precision Robotic Manipulation [[paper]](https://arxiv.org/abs/2512.23703)
+- (2026)! Robometer: Scaling General-Purpose Robotic Reward Models via Trajectory Comparisons [[paper]](https://arxiv.org/abs/2603.02115)
+- (2026)! Robo-Dopamine 2.0: History-Conditioned and OOD-Aware Process Reward Modeling for Robotic Manipulation [[paper]](https://arxiv.org/abs/2608.15680)
+- (2026)! FIERCE: From Generalist Robot Policies to Fast Specialists via Progress-Failure Feedback [[paper]](https://arxiv.org/abs/2609.18651)
+- (2026)! RoboStep: Robot Rewards Benefit from Tracking Task Progress Step by Step [[paper]](https://arxiv.org/abs/2611.39097)
+- (2026)! Under Pressure: Characterizing the Reliability of Learned Rewards in Real-World Robot Reinforcement Learning [[paper]](https://arxiv.org/abs/2612.24602)
 
 #### State Representation
 
@@ -154,6 +193,7 @@ This section explores how generative AI models address key challenges in robotic
 - Foundation Reinforcement Learning (FRL) [[paper]](https://arxiv.org/abs/2310.02635)
 - (2025)! Video Generators are Robot Policies [[paper]](https://arxiv.org/abs/2508.00795)
 - (2025)! Pre-Trained Video Generative Models as World Simulators [[paper]](https://arxiv.org/abs/2502.07825)
+- (2026)! Learning Visual Feature-Based World Models via Residual Latent Action [[paper]](https://arxiv.org/abs/2605.07079)
 
 ##### 2.Foundation world models for model-based RL
 - Daydreamer: World models for physical robot learning [[paper]](https://arxiv.org/abs/2206.14176)
@@ -188,6 +228,8 @@ This section explores how generative AI models address key challenges in robotic
 - (2025)! Offline Robotic World Model: Learning Robotic Policies without a Physics Simulator [[paper]](https://arxiv.org/abs/2504.16680)
 - (2025)! Efficient Reinforcement Learning by Guiding Generalist World Models with Non-Curated Data [[paper]](https://arxiv.org/abs/2502.19544)
 - (2025)! RLVR-World: Training World Models with Reinforcement Learning [[paper]](https://thuml.github.io/RLVR-World/)
+- (2026)! Morphology-Conditioned World Model for Cross-Embodiment Quadrupedal Locomotion [[paper]](https://arxiv.org/abs/2604.08780)
+- (2026)! WCM: A World Critic Model for Vision-Language-Action Reinforcement Learning [[paper]](https://arxiv.org/abs/2607.29613)
 
 ####   Planning & Exploration
 
@@ -199,6 +241,7 @@ This section explores how generative AI models address key challenges in robotic
 - (2025)! LaGR-SEQ: Language-guided reinforcement learning with sample-efficient querying [[paper]](https://link.springer.com/article/10.1007/s00521-025-11156-y)
 - (2025)! Language-Conditioned Offline RL for Multi-Robot Navigation [[paper]](https://ieeexplore.ieee.org/abstract/document/11127288)
 - (2025)! LLM-Explorer: A Plug-in Reinforcement Learning Policy Exploration Enhancement Driven by Large Language Models [[paper]](https://arxiv.org/abs/2505.15293)
+- (2026)! FARE: Fast-Slow Agentic Robotic Exploration [[paper]](https://arxiv.org/abs/2601.14681)
 
 ##### 2.VLMs for exploration
 - RL-VLM-F: Reinforcement Learning from Vision Language Foundation Model Feedback [[paper]](https://arxiv.org/abs/2402.03681)
@@ -209,6 +252,8 @@ This section explores how generative AI models address key challenges in robotic
 - (2025)! Teaching RL Agents to Act Better: VLM as Action Advisor for Online Reinforcement Learning [[paper]](https://arxiv.org/abs/2509.21126)
 - (2025)! VLM Q-Learning: Aligning Vision-Language Models for Interactive Decision-Making [[paper]](https://arxiv.org/abs/2505.03181)
 - (2025)! ERA: Transforming VLMs into Embodied Agents via Embodied Prior Learning and Online Reinforcement Learning [[paper]](https://arxiv.org/abs/2510.12693)
+- (2026)! EXIMO: VLM Guided Exploration of VLA Policies [[paper]](https://arxiv.org/abs/2608.19891)
+- (2026)! SPEAR: Selective Preference Elicitation with Adaptive Rewards for VLM-Guided Robotic Manipulation [[paper]](https://arxiv.org/abs/2610.21621)
 
 ##### 3.LLMs for planning
 - Do As I Can, Not As I Say: Grounding Language in Robotic Affordances [[paper]](https://arxiv.org/abs/2204.01691)
@@ -229,6 +274,7 @@ This section explores how generative AI models address key challenges in robotic
 - (2025)! Collision- and Reachability-Aware Multi-Robot Control with Grounded LLM Planners [[paper]](https://arxiv.org/abs/2505.20573)
 - (2025)! Multi-Agent Fuzzy Reinforcement Learning With LLM for Cooperative Navigation of Endovascular Robotics [[paper]](https://ieeexplore.ieee.org/abstract/document/11078928)
 - (2025)! Evaluating a Hybrid LLM Q-Learning/DQN Framework for Adaptive Obstacle Avoidance in Embedded Robotics [[paper]](https://www.mdpi.com/2673-2688/6/6/115)
+- (2026)! When Should a Robot Think? Resource-Aware Reasoning via Reinforcement Learning for Embodied Robotic Decision-Making [[paper]](https://arxiv.org/abs/2603.16673)
 
 ##### 4.Diffusion models for planning and exploration
 - Generative adversarial imitation learning [[paper]](https://doi.org/10.48550/arXiv.1606.03476)
@@ -280,6 +326,73 @@ This section explores how generative AI models address key challenges in robotic
 - (2025)! DreamControl: Human-Inspired Whole-Body Humanoid Control for Scene Interaction via Guided Diffusion [[paper]](https://arxiv.org/abs/2509.14353)
 - (2025)! Continual Diffuser (CoD): Mastering Continual Offline RL With Experience Rehearsal [[paper]](https://ieeexplore.ieee.org/abstract/document/11165204)
 - (2025)! PegasusFlow: Parallel Rolling-Denoising Score Sampling for Robot Diffusion Planner Flow Matching [[paper]](https://arxiv.org/abs/2509.08435)
+- (2026)! Diffusion Modulation via Environment Mechanism Modeling for Planning [[paper]](https://arxiv.org/abs/2602.20422)
+- (2026)! Shortcut Trajectory Planning for Efficient Offline Reinforcement Learning [[paper]](https://arxiv.org/abs/2607.09336)
+- (2026)! Diffusion Policies for Short-Horizon Planning in Robot Crowd Navigation [[paper]](https://arxiv.org/abs/2608.27158)
+- (2026)! Diffusion Subgoal Planning for Long-Horizon Offline Goal-Conditioned Reinforcement Learning [[paper]](https://arxiv.org/abs/2609.34575)
+- (2026)! DiPLO: Self-distilled Diffusion Planning for Loco-manipulation [[paper]](https://arxiv.org/abs/2610.24847)
+- (2026)! DPDP: Diffusion Policy-Steered Diffusion Planner for Offline Reinforcement Learning [[paper]](https://arxiv.org/abs/2611.10993)
+
+#### Training environments and curricula
+
+##### Generated tasks and curricula
+
+Generative models build training scenes, specify tasks or choose which skills an RL agent should practice next.
+
+- (2026)! Scaling Sim-to-Real VLA Reinforcement Learning with Generative 3D Worlds [[paper]](https://arxiv.org/abs/2603.18532)
+- (2026)! EmbodiedGen V2: An Agentic, Simulation-Ready 3D World Engine for Embodied AI [[paper]](https://arxiv.org/abs/2607.07459)
+- (2026)! LEACL: LLM-Enhanced Automatic Curriculum Learning for Reinforcement Learning in Long-Horizon Manipulation Tasks [[paper]](https://arxiv.org/abs/2607.23515)
+- (2026)! LLMs as MDP Designers: A Dependency-Aware Agentic Framework for Automated Robot Policy Generation [[paper]](https://arxiv.org/abs/2611.04974)
+
+##### World models as simulators
+
+A learned simulator predicts how a scene changes in response to actions. The resulting trajectories provide experience for training a robot policy or planner.
+
+- (2026)! World-VLA-Loop: Closed-Loop Learning of Video World Model and VLA Policy [[paper]](https://arxiv.org/abs/2602.06508)
+- (2026)! RISE: Self-Improving Robot Policy with Compositional World Model [[paper]](https://arxiv.org/abs/2602.11075)
+- (2026)! WoVR: World Models as Reliable Simulators for Post-Training VLA Policies with RL [[paper]](https://arxiv.org/abs/2602.13977)
+- (2026)! DreamPlan: Efficient Reinforcement Fine-Tuning of Vision-Language Planners via Video World Models [[paper]](https://arxiv.org/abs/2603.16860)
+- (2026)! Towards Practical World Model-based Reinforcement Learning for Vision-Language-Action Models [[paper]](https://arxiv.org/abs/2603.20607)
+- (2026)! Reinforcing VLAs in Task-Agnostic World Models [[paper]](https://arxiv.org/abs/2605.12334)
+- (2026)! Scaling Reinforcement Learning in World Models for Generalist Embodied Agents [[paper]](https://arxiv.org/abs/2612.35592)
+
+#### Guidance for robot control
+
+##### Language and action feedback
+
+A language prompt can select a skill, while a specialist policy or reasoning model can correct individual actions during a task.
+
+- (2026)! Adapting Generalist Robot Policies with Semantic Reinforcement Learning [[paper]](https://arxiv.org/abs/2606.31958)
+- (2026)! Generalists Act, Specialists Intervene: Modular Stage-Selective Reinforcement Learning for Vision-Language-Action Manipulation [[paper]](https://arxiv.org/abs/2609.26467)
+- (2026)! Agent-Guided Reinforcement Learning for Robot Policy Improvement [[paper]](https://arxiv.org/abs/2612.38679)
+- (2026)! COLD: Correcting Open-Loop Dexterous Trajectories from Reinforcement Learning with LLMs and Human Feedback [[paper]](https://arxiv.org/abs/2612.41132)
+
+##### Residual RL and policy steering
+
+These methods use RL to adjust a pretrained policy’s actions, latent variables or sampling noise. Some also learn when to query the policy again.
+
+- (2026)! Beyond Action Residuals: Real-World Robot Policy Steering via Bottleneck Latent Reinforcement Learning [[paper]](https://arxiv.org/abs/2605.19919)
+- (2026)! Elastic Queries Reinforcement Learning: Self-Aware Policy Execution for VLA Models [[paper]](https://arxiv.org/abs/2606.14375)
+- (2026)! Object-Centric Residual RL for Zero-Shot Sim-to-Real VLA Enhancement [[paper]](https://arxiv.org/abs/2606.18953)
+- (2026)! Guided Action Flow: Value-Guided Sampling for Frozen Vision-Language-Action Policies [[paper]](https://arxiv.org/abs/2607.02092)
+- (2026)! Foresight Residual RL for Long-Horizon Robot Manipulation with Vision-Language-Action Models [[paper]](https://arxiv.org/abs/2607.16506)
+- (2026)! RL²-VLA: Adaptive RL Latent Compositional Steering with Test-Time Scaling for Vision-Language-Action Models [[paper]](https://arxiv.org/abs/2607.26991)
+- (2026)! Beyond Noise Steering: Dual-Latent Space Reinforcement Learning for Generative Robot Policy [[paper]](https://arxiv.org/abs/2609.11270)
+- (2026)! Imagine-RL: Residual-Confidence-Guided Cross-Attention for World-Model-Augmented VLA Reinforcement Learning [[paper]](https://arxiv.org/abs/2609.24033)
+- (2026)! VLaRL: Augmenting Vision-Language-Action Models with Simulation-Trained Latent-Conditioned Residual RL [[paper]](https://arxiv.org/abs/2609.30868)
+- (2026)! LoRN: Low-Rank Noise Steering for Generative Robot Policies [[paper]](https://arxiv.org/abs/2611.23628)
+
+##### Generative priors for whole-body control
+
+Generated motions, keyframes and visual instructions guide RL controllers that coordinate locomotion, balance and manipulation.
+
+- (2025)! From Generated Human Videos to Physically Plausible Robot Trajectories [[paper]](https://arxiv.org/abs/2512.05094)
+- (2025)! WholeBodyVLA: Towards Unified Latent VLA for Whole-Body Loco-Manipulation Control [[paper]](https://arxiv.org/abs/2512.11047)
+- (2026)! DreamControl-v2: Simpler and Scalable Autonomous Humanoid Skills via Trainable Guided Diffusion Priors [[paper]](https://arxiv.org/abs/2604.00202)
+- (2026)! Learning Whole-Body Humanoid Locomotion via Motion Generation and Motion Tracking [[paper]](https://arxiv.org/abs/2604.17335)
+- (2026)! ADAPT: Agile Diffusion Action Priors for Robust and Steerable Online Text-Driven Humanoid Control [[paper]](https://arxiv.org/abs/2609.00677)
+- (2026)! KINO: A Keyframe Interface for VLM Planning and Whole-Body Control in Humanoid Loco-Manipulation [[paper]](https://arxiv.org/abs/2609.18869)
+- (2026)! Bridging vision-language reasoning and learned control for legged navigation in the wild [[paper]](https://arxiv.org/abs/2611.25215)
 
 ## RL for Generative Policies 
 The second primary dimension of our taxonomy examines RL methods used to train generative models, offering a complementary perspective to Generative AI Tools for RL. Here, we analyze works that employ RL-based approaches to pre-train, fine-tune, or distill generative policies—where reinforcement learning is used directly to optimize models for action generation. We organize our discussion along three secondary dimensions, which we refer to as: (i) RL-Based Pre-Training, (ii) RL-Based Fine-Tuning, and (iii) Policy Distillation.
@@ -305,6 +418,8 @@ The second primary dimension of our taxonomy examines RL methods used to train g
   - (2025)! ManipLVM-R1: Reinforcement Learning for Reasoning in Embodied Manipulation with Large Vision-Language Models [[paper]](https://arxiv.org/abs/2505.16517)
   - (2025)! Enhancing Vision-Language Model Training with Reinforcement Learning in Synthetic Worlds for Real-World Success [[paper]](https://arxiv.org/abs/2508.04280)
   - (2025)! MoRE: Unlocking Scalability in Reinforcement Learning for Quadruped Vision-Language-Action Models [[paper]](https://arxiv.org/abs/2503.08007)
+  - (2026)! E²DT: Efficient and Effective Decision Transformer with Experience-Aware Sampling for Robotic Manipulation [[paper]](https://arxiv.org/abs/2605.00159)
+  - (2026)! Towards Scalable Multi-Task Reinforcement Learning with Large Decision Models [[paper]](https://arxiv.org/abs/2606.24962)
 
 #### 2.Diffusion Policy
   - Consistency Models as a Rich and Efficient Policy Class for Reinforcement Learning [[paper]](https://arxiv.org/abs/2309.16984)
@@ -326,6 +441,8 @@ The second primary dimension of our taxonomy examines RL methods used to train g
   - Diffusion Policies for Out-of-Distribution Generalization in Offline Reinforcement Learning [[paper]](https://ieeexplore.ieee.org/abstract/document/10423845)
   - (2025)! Non-differentiable Reward Optimization for Diffusion-based Autonomous Motion Planning [[paper]](https://arxiv.org/abs/2507.12977)
   - (2025)! D3P: Dynamic Denoising Diffusion Policy via Reinforcement Learning [[paper]](https://arxiv.org/abs/2508.06804)
+  - (2026)! TMRL: Diffusion Timestep-Modulated Pretraining Enables Exploration for Efficient Policy Finetuning [[paper]](https://arxiv.org/abs/2605.12236)
+  - (2026)! A Single Diffusion-Policy Controller for Multi-Task Block Pushing with Zero-Shot Sim-to-Real Transfer [[paper]](https://arxiv.org/abs/2607.10892)
 
 ### Generative Policy RL Fine-Tuning
   - Policy Agnostic RL Fine-Tuning Multiple Policy Classes with Actor-Critic RL [[paper]](https://policyagnosticrl.github.io/#:~:text=We%20introduce%20Policy-2.Agnostic%20RL,and%20transformer-based%20autoregressive%20policies.)
@@ -351,17 +468,106 @@ The second primary dimension of our taxonomy examines RL methods used to train g
   - (2025)! Steering Your Diffusion Policy with Latent Space Reinforcement Learning [[paper]](https://arxiv.org/abs/2506.15799)
   - (2025)! Fine-tuning Diffusion Policies with Backpropagation Through Diffusion Timesteps [[paper]](https://arxiv.org/abs/2505.10482)
 
+#### Vision-language-action models
+
+These studies examine how reinforcement learning changes vision-language-action (VLA) models, which parameters to update and how the resulting policies generalize to new tasks.
+
+  - (2026)! TwinRL: Digital Twin-Driven Reinforcement Learning for Real-World Robotic Manipulation [[paper]](https://arxiv.org/abs/2602.09023)
+  - (2026)! GigaBrain-0.5M*: a VLA That Learns From World Model-Based Reinforcement Learning [[paper]](https://arxiv.org/abs/2602.12099)
+  - (2026)! Beyond Imitation: Reinforcement Learning-Based Sim-Real Co-Training for VLA Models [[paper]](https://arxiv.org/abs/2602.12628)
+  - (2026)! SmoothVLA: Aligning Vision-Language-Action Models with Physical Constraints via Intrinsic Smoothness Optimization [[paper]](https://arxiv.org/abs/2603.13925)
+  - (2026)! What to Ignore, What to React: Visually Robust RL Fine-Tuning of VLA Models [[paper]](https://arxiv.org/abs/2605.13105)
+  - (2026)! TEMPO: Semantic-Action Decoupled RL Post-Training for Vision-Language-Action Models [[paper]](https://arxiv.org/abs/2608.07314)
+  - (2026)! The Low-Rank Structure of VLA Reinforcement Learning [[paper]](https://arxiv.org/abs/2609.34599)
+  - (2026)! Many Ways to Succeed: Diversity-Driven RL Fine-Tuning for VLA Generalization [[paper]](https://arxiv.org/abs/2610.09943)
+  - (2026)! Reinforcement Learning Enables Scaling Generalist Robot Policy Improvement [[paper]](https://arxiv.org/abs/2611.06905)
+  - (2026)! Reinforcement Learning for VLAs Requires Updating Only a Single Layer [[paper]](https://arxiv.org/abs/2611.37735)
+  - (2026)! GrowMoE: A Growing Mixture of Experts for Lifelong Reinforcement Learning of Vision-Language-Action Policies [[paper]](https://arxiv.org/abs/2612.08445)
+
+#### Learning from real-world experience
+
+Robots collect experience through autonomous trials and human interventions. These papers cover learning on a single robot and sharing experience across a fleet.
+
+  - (2025)! RL-100: Performant Robotic Manipulation with Real-World Reinforcement Learning [[paper]](https://arxiv.org/abs/2510.14830)
+  - (2025)! π<sup>∗</sup><sub>0.6</sub>: a VLA That Learns From Experience [[paper]](https://arxiv.org/abs/2511.14759)
+  - (2026)! SOP: A Scalable Online Post-Training System for Vision-Language-Action Models [[paper]](https://arxiv.org/abs/2601.03044)
+  - (2026)! RL Token: Bootstrapping Online RL with Vision-Language-Action Models [[paper]](https://arxiv.org/abs/2604.23073)
+  - (2026)! Learning While Deploying: Fleet-Scale Reinforcement Learning for Generalist Robot Policies [[paper]](https://arxiv.org/abs/2605.00416)
+  - (2026)! EXPO-FT: Sample-Efficient Reinforcement Learning Finetuning for Vision-Language-Action Models [[paper]](https://arxiv.org/abs/2605.25477)
+  - (2026)! VLA-Precision: Asymmetric Co-Bootstrapping for Efficient Real-World Online RL of Vision-Language-Action Models [[paper]](https://arxiv.org/abs/2609.04355)
+  - (2026)! Reinforcement Learning for Real-Time Vision-Language-Action Policies [[paper]](https://arxiv.org/abs/2609.18207)
+  - (2026)! Towards High-DoF Dexterous Manipulation through VLA Post-Training [[paper]](https://arxiv.org/abs/2609.19666)
+  - (2026)! BEE: Intervention-Adaptive Real-World Reinforcement Learning with Vision-Language-Action Models [[paper]](https://arxiv.org/abs/2609.27450)
+  - (2026)! Find Something You Can't Do: Agentic Real-World Reinforcement Learning for Self-Improving VLA Models [[paper]](https://arxiv.org/abs/2609.32069)
+
+#### Diffusion policy optimization
+
+These methods use rewards to improve action generation during denoising and to guide exploration during online learning.
+
+  - (2025)! D2PPO: Diffusion Policy Policy Optimization with Dispersive Loss [[paper]](https://arxiv.org/abs/2508.02644)
+  - (2026)! Beyond Imitation: Reinforcement Learning Fine-Tuning for Adaptive Diffusion Navigation Policies [[paper]](https://arxiv.org/abs/2603.12868)
+  - (2026)! DIA: Denoising Intermediate Advantage for Diffusion Policy Optimization [[paper]](https://arxiv.org/abs/2609.12245)
+  - (2026)! RoboFFT: Finetuning generative robot policy via online reinforcement learning with forward process [[paper]](https://arxiv.org/abs/2609.32236)
+  - (2026)! CFG-Policy: Unified Diffusion Policy Learning Framework via Classifier-free Guidance [[paper]](https://arxiv.org/abs/2610.14936)
+  - (2026)! Rethinking Exploration in Online RL with Diffusion-Based Robot Policies [[paper]](https://arxiv.org/abs/2612.17766)
+
+#### Flow matching policies
+
+Flow matching policies transform noise into robot actions through a learned velocity field. These papers study how to train or refine that field using RL.
+
+  - (2025)! ReinFlow: Fine-tuning Flow Matching Policy with Online Reinforcement Learning [[paper]](https://arxiv.org/abs/2505.22094)
+  - (2025)! Reinforcement Learning for Flow-Matching Policies [[paper]](https://arxiv.org/abs/2507.15073)
+  - (2025)! Flow Matching Policy Gradients [[paper]](https://arxiv.org/abs/2507.21053)
+  - (2025)! Reinforcement Fine-Tuning of Flow-Matching Policies for Vision-Language-Action Models [[paper]](https://arxiv.org/abs/2510.09976)
+  - (2025)! π<sub>RL</sub>: Online RL Fine-tuning for Flow-based Vision-Language-Action Models [[paper]](https://arxiv.org/abs/2510.25889)
+  - (2026)! Flow Policy Gradients for Robot Control [[paper]](https://arxiv.org/abs/2602.02481)
+  - (2026)! IG-RFT: An Interaction-Guided RL Framework for VLA Models in Long-Horizon Robotic Manipulation [[paper]](https://arxiv.org/abs/2602.20715)
+  - (2026)! Q-VGM: Q-Guided Value-Gradient Matching for Offline-to-Online RL of Flow-Matching VLA Policies [[paper]](https://arxiv.org/abs/2606.08015)
+  - (2026)! Reinforcement Learning for Flow-Matching Policies with Density Transport [[paper]](https://arxiv.org/abs/2606.08602)
+  - (2026)! StructRL: Structured Action-Space Exploration for Flow-Based VLAs [[paper]](https://arxiv.org/abs/2608.15139)
+  - (2026)! OVOGO: Offline Value-Guided On-Policy Generative Optimization for Flow-Based Vision-Language-Action Models [[paper]](https://arxiv.org/abs/2611.30477)
+
+#### Video and world-action models
+
+These methods use rewards to improve generated video, the actions paired with it, or both. For papers that use predicted trajectories to train a separate policy, see [World models as simulators](#world-models-as-simulators).
+
+  - (2026)! EVA: Aligning Video World Models with Executable Robot Actions via Inverse Dynamics Rewards [[paper]](https://arxiv.org/abs/2603.17808)
+  - (2026)! Enhancing Policy Learning with World-Action Model [[paper]](https://arxiv.org/abs/2603.28955)
+  - (2026)! WAM-RL: World-Action Model Reinforcement Learning with Reconstruction Rewards and Online Video SFT [[paper]](https://arxiv.org/abs/2606.17906)
+  - (2026)! HALO-WA: Hybrid-Attention Latent-Guided Online Reinforcement Learning for World-Action Models [[paper]](https://arxiv.org/abs/2607.04265)
+  - (2026)! Achieve What You Imagined: Learning to Align Actions with Visual Plans [[paper]](https://arxiv.org/abs/2609.33832)
+
+#### Robot reasoning and navigation
+
+RL trains models to interpret instructions, plan routes or select robot commands over multiple steps.
+
+  - (2025)! VLN-R1: Vision-Language Navigation via Reinforcement Fine-Tuning [[paper]](https://arxiv.org/abs/2506.17221)
+  - (2026)! LongNav-R1: Horizon-Adaptive Multi-Turn RL for Long-Horizon VLA Navigation [[paper]](https://arxiv.org/abs/2602.12351)
+  - (2026)! Training Reasoning Models in Simulation to Natively Use Real Robots [[paper]](https://arxiv.org/abs/2611.18562)
+  - (2026)! Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning [[paper]](https://arxiv.org/abs/2612.02557)
+  - (2026)! NavBrain-VLN: A Self-Evolving and Collaborative System for Vision-Language Navigation [[paper]](https://arxiv.org/abs/2612.05398)
+  - (2026)! Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use [[paper]](https://arxiv.org/abs/2612.15470)
+  - (2026)! Native-RUA: Learning to Use Robots Beyond Action Policies [[paper]](https://arxiv.org/abs/2612.28879)
+
 ### Policy Distillation
 - Rldg: Robotic generalist policy distillation via reinforcement learning [[paper]](https://doi.org/10.48550/arXiv.2412.09858)
 - Evaluating real-world robot manipulation policies in simulation [[paper]](https://doi.org/10.48550/arXiv.2405.05941)
 - (2025)! Refined policy distillation: From vla generalists to rl experts [[paper]](https://doi.org/10.48550/arXiv.2503.05833)
 - (2025)! VLMs-Guided Representation Distillation for Efficient Vision-Based Reinforcement Learning [[paper]](https://openaccess.thecvf.com/content/CVPR2025/html/Xu_VLMs-Guided_Representation_Distillation_for_Efficient_Vision-Based_Reinforcement_Learning_CVPR_2025_paper.html)
 - (2025)! RLRC: Reinforcement Learning-based Recovery for Compressed Vision-Language-Action Models [[paper]](https://arxiv.org/abs/2506.17639)
+- (2025)! Beyond Human Demonstrations: Diffusion-Based Reinforcement Learning to Generate Data for VLA Training [[paper]](https://arxiv.org/abs/2509.19752)
 - (2026)! Jump-Start Reinforcement Learning with Vision-Language-Action Regularization [[paper]](https://arxiv.org/abs/2604.13733)
+- (2026)! Beyond Policy Patches: Distilling RL Specialists into Vision-Language-Action Policies [[paper]](https://arxiv.org/abs/2611.02777)
+- (2026)! WAM-Policy: World Action Models with On-Policy Distillation for Quadrupedal Loco-Manipulation [[paper]](https://arxiv.org/abs/2611.24011)
+- (2026)! Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Robotic Manipulation [[paper]](https://arxiv.org/abs/2612.26675)
 
 ### Policy Safety (new!)
 - (2025)! SafeVLA: Towards Safety Alignment of VisionLanguage-Action Model via Constrained Learning [[paper]](https://arxiv.org/pdf/2503.03480)
 - (2025)! Collision- and Reachability-Aware Multi-Robot Control with Grounded LLM Planners [[paper]](https://arxiv.org/abs/2505.20573)
+- (2026)! SafeDojo: Safe Reinforcement Learning for VLA via Interactive World Model [[paper]](https://arxiv.org/abs/2606.20698)
+- (2026)! ShieldVLA: Feasibility-Aware Safety Alignment for Vision-Language-Action Models [[paper]](https://arxiv.org/abs/2609.13231)
+- (2026)! VLA-Stem: A Lightweight Safety Mechanism for Vision-Language-Action Models via Reinforcement Learning [[paper]](https://arxiv.org/abs/2610.37378)
+- (2026)! DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models [[paper]](https://arxiv.org/abs/2612.17024)
   
 ## Citation
 
